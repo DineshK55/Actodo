@@ -9,7 +9,7 @@ function TodoItem(props)
 
    var temparr = activityARR.filter(function(item){
 
-    if(item.id == deleteid)
+    if(item.id === deleteid)
     {
       return false
     }else{
